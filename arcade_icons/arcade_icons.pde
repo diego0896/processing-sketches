@@ -26,6 +26,20 @@ fill(0);
 triangle (263, 160, 275, 145, 287, 160); 
 triangle (287, 160, 299, 145, 311, 160); 
 triangle (311, 160, 323, 145, 335, 160); 
+
 // Power-up (bottom-left quarter)
+fill(239, 191, 4);
+ellipse( 100, 300, 100, 130);
+stroke(211,175,55);
+strokeWeight(7);
+line(100,325, 100,280);
+line(100,280, 95 , 290);
+line(90,325, 110,325);
+
+
+
+
+
+
 
 // My icon (bottom-right quarter)
