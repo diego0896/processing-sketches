@@ -14,18 +14,18 @@ triangle(100, 100, 170, 60, 170, 140);
 
 // Ghost (top-right quarter)
 fill(255,0,0);
-ellipse(300, 100, 100, 100);
-rect(250, 100, 100, 70);
+ellipse(300, 90, 100, 100);
+rect(250, 90, 100, 70);
 fill(255);
-ellipse(282, 105, 26, 32);
-ellipse(318, 105, 26, 32);
+ellipse(282, 95, 26, 32);
+ellipse(318, 95, 26, 32);
 fill(0,0,255);
-ellipse(288, 110, 12, 14);
-ellipse(324, 110, 12, 14);
+ellipse(288, 100, 12, 14);
+ellipse(324, 100, 12, 14);
 fill(0);
-triangle (263, 170, 275, 155, 287, 170); 
-triangle (287, 170, 299, 155, 311, 170); 
-triangle (311, 170, 323, 155, 335, 170); 
+triangle (263, 160, 275, 145, 287, 160); 
+triangle (287, 160, 299, 145, 311, 160); 
+triangle (311, 160, 323, 145, 335, 160); 
 // Power-up (bottom-left quarter)
 
 // My icon (bottom-right quarter)
