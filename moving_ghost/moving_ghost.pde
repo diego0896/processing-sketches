@@ -1,11 +1,31 @@
+// moving_ghost.pde
+// A ghost that moves, drawn with variables
+// By: Diego Lopez
+
 size(400, 400);
 background(0);
 noStroke();
 
+int ghostX = 300;   // the center of the ghost's dome
+int ghostY = 80;
+
+void setup() {
+  size(400, 400);
+  noStroke();
+}
+
+void draw() {
+  background(0);
+
+  // Ghost
+  fill(255, 0, 0);
+  ellipse(ghostX, ghostY, 100, 100);       // dome
+
+}
+
 // Ghost
 
-int ghostX = 100;   // the center of the ghost's dome
-int ghostY = 80;
+
 
 
 fill(255, 0, 0);
