@@ -4,9 +4,10 @@
 
 
 
-int ghostX = 300;   // the center of the ghost's dome
-int ghostY = 80;
-
+int ghostX = 50;   // the center of the ghost's dome
+int ghostY = 150;
+int speed = 2;
+ 
 void setup() {
   size(400, 400);
   noStroke();
@@ -14,11 +15,11 @@ void setup() {
 
 void draw() {
   background(0);
-ghostX = mouseX;    // the ghost follows the mouse
-ghostY = mouseY;
+//ghostX = mouseX;    // the ghost follows the mouse
+//ghostY = mouseY;
 
   // Ghost
-
+  
   
     fill(255, 0, 0);
 ellipse(ghostX, ghostY, 100, 100);               // dome
@@ -33,6 +34,9 @@ ellipse(ghostX + 18, ghostY + 5, 26, 32);
 fill(0, 0, 255);                          // pupils
 ellipse(ghostX - 12, ghostY + 10, 12, 14);
 ellipse(ghostX + 24, ghostY + 10, 12, 14);
+
+ghostX =  min(ghostX + speed, width - 50);   // float right
+//println("ghostX is " + ghostX);
 
 }
 
