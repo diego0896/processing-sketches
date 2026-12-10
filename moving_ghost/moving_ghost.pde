@@ -3,10 +3,10 @@
 // By: Diego Lopez
 
 
-
-int ghostX = 50;   // the center of the ghost's dome
-int ghostY = 150;
-int speed = 2;
+// Data dictionary
+int ghostX = 50;   // the center of the ghost's dome, in pixels: 50 to 350
+int ghostY = 150;  // in pixels: 50 to 350
+int speed = 5;     // the speed it moves in, fps
  
 void setup() {
   size(400, 400);
@@ -36,8 +36,7 @@ ellipse(ghostX - 12, ghostY + 10, 12, 14);
 ellipse(ghostX + 24, ghostY + 10, 12, 14);
 
 ghostX =  min(ghostX + speed, width - 50);   // float right
+//ghostY =  min(ghostY + speed, height - 50 );   // float right
 //println("ghostX is " + ghostX);
 
 }
-
-// Ghost
